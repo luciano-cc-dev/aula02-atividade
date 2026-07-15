@@ -16,8 +16,14 @@ def transferir_pix(saldo_conta, valor_transferencia):
 # Escreva abaixo os seus testes (um exemplo já está feito):
 
 # Exemplo: Forçando o Caminho 1 (Valor inválido)
-print("Teste Caminho 1:", transferir_pix(saldo_conta=100, valor_transferencia=0))
+print("Teste Caminho 1:", transferir_pix(saldo_conta=500, valor_transferencia=100))
 
 # Escreva os seus próximos testes aqui:
-# print(...)
-# print(...)
+print("Teste Caminho 2:", transferir_pix(saldo_conta=50, valor_transferencia=200))
+print("Teste Caminho 3:", transferir_pix(saldo_conta=100, valor_transferencia=0))
+
+
+# Analise os blocos if. Quantos "caminhos lógicos" diferentes o sistema pode tomar? (Ou seja, de quantas formas diferentes a função pode terminar com um return?).
+# pode tomar 3
+# No final do ficheiro pix.py, escreva linhas de código (print) para testar todos os caminhos lógicos possíveis, garantindo que o seu teste passa por todas as partes do código.
+# feito!
